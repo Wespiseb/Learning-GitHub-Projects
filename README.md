@@ -21,10 +21,9 @@ Each assignment is a GitHub **issue** that is added to a Project. The Project sh
 ## Adding an assignment
 
 1. Open the Project and click **+ Add item** at the bottom of the table (or board column).
-2. Type `#` and pick the repo to create a new issue, or pick an existing issue.
-3. Write the assignment name as the title.
-4. Fill in Status, Priority, Class, Due date, and Time Due.
-5. Press Enter to save.
+2. Write the assignment name as the title.
+3. Fill in Status, Priority, Class, Due date, and Time Due.
+4. Press Enter to save.
 
 ## Updating an assignment
 
